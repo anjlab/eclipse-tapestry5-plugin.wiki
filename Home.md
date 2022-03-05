@@ -1,4 +1,6 @@
-# Welcome
+# Welcome!
+
+## Eclipse Update site
 
 This Wiki is used primarily to host the Eclipse update site for the plugin:
 
@@ -27,10 +29,10 @@ update-site/
      +- features/
 ```
 
-### How to publish a new release
+## How to publish a new release
 
-Prerequisites:
-
+> Prerequisites:
+>
 > 1. You know [How to build](https://github.com/anjlab/eclipse-tapestry5-plugin#how-to-build)
 >
 > 2. You cloned this Wiki Git repository:
